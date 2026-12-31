@@ -1,3 +1,6 @@
 *.key
 *.log
 *.tar.gz
+*.swp
+*.swo
+*.swn
